@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlmodel
+sqlalchemy
+python-jose
+google-auth
+requests
